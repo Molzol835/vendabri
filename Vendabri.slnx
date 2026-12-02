@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Vendabri.Application/Vendabri.Application.csproj" />
+    <Project Path="src/Vendabri.Domain/Vendabri.Domain.csproj" />
+    <Project Path="src/Vendabri.Infrastructure/Vendabri.Infrastructure.csproj" />
+    <Project Path="src/Vendabri.Web/Vendabri.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Vendabri.Tests/Vendabri.Tests.csproj" />
+  </Folder>
+</Solution>
